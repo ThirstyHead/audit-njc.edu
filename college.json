@@ -1,0 +1,10 @@
+{
+  "name": "Northeastern Junior College",
+  "slug": "njc",
+  "domain": "njc.edu",
+  "baseUrl": "https://njc.edu",
+  "toolingRepo": "audit-njc.edu",
+  "resultsRepo": "njc-audit",
+  "siteName": "Northeastern Junior College",
+  "canonicalSiteUrl": "https://thirstyhead.com/njc-audit/"
+}
